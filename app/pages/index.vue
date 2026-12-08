@@ -382,9 +382,10 @@ import { onMounted, onUnmounted, ref } from 'vue';
 const featuredPosts = await queryCollection("blog").order("date", "DESC").limit(3).all();
 
 const titles = [
-  "Staff Platform & Systems Engineer",
-  "Principal IT Architect",
-  "Lead SRE/DevOps Ops Engineer",
+  "Senior Platform & SRE Engineer ",
+  "DataOps & Data Platform",
+  "Backend Engineering",
+  "Agentic Fullstack Engineering",
   "Code Writer",
 ];
 const currentTitleIndex = ref(0);
